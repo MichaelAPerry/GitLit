@@ -13,15 +13,15 @@ GitLit runs no AI of its own. An author connects their **own** Claude to GitLit
 over MCP to do research; the platform never holds a model key and never writes
 prose.
 
-> ### Status: pre-launch — not yet hosted
+> ### Status: finished experiment, not planned for hosting
 >
-> This is the open source code for GitLit, ahead of a public launch. **There is
-> no live site yet.** The code is complete enough for a small private test: it
-> builds, 758 tests pass, and it has been driven end to end — a real `git clone`
-> over the network, a real sign-in email, a real provenance receipt verified
-> from a fresh clone. What has *not* happened is a production deployment (see
-> [what's missing](#status--what-works-and-whats-missing)). If you found this
-> repo looking for the product, it isn't open to sign-ups yet.
+> The code is complete enough for a small private test: it builds, 758 tests pass,
+> and it has been driven end to end (a real `git clone` over the network, a real
+> sign-in email, a real provenance receipt verified from a fresh clone). There is
+> no live site and none is planned: tools writers already use, such as Grammarly
+> Authorship, now cover most of the "show how it was written" need. The signed,
+> offline-verifiable receipt format is the part most worth reusing. Anyone is
+> welcome to run it or build on it under the MIT license.
 >
 > Provenance here is **evidence, not proof** — see [Security](./SECURITY.md).
 > GitLit makes tampering with a genuine history evident; it is not a guarantee
@@ -628,3 +628,4 @@ The honest list of what is not yet built is up top under
   verification registry (Phase 7). Until then, treat a green verification as
   strong evidence, never as proof that a human wrote the text. This is spelled
   out in [`SECURITY.md`](./SECURITY.md).
+
